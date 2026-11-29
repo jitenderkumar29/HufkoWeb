@@ -454,6 +454,7 @@ export const FoodDietHeroBannerLeftContent: BannerItemContent[] = [
   { id: '164', foodId: 'multigrain_sandwich', title: 'Premium Quality Delicious', subtitle: 'Multigrain Sandwich', category: 'MULTIGRAIN_SANDWICH_DIET', discount: '', imgUrl: '/products/multigrain_sandwich_dietFoodHeroBanner.png', align: 'left' },
   { id: '165', foodId: 'soya_chaap', title: 'Premium Quality Delicious', subtitle: 'Soya Chaap', category: 'SOYA_CHAAP_DIET', discount: '', imgUrl: '/products/soya_chaap_dietFoodHeroBanner.png', align: 'left' },
   { id: '166', foodId: 'idli_sambar', title: 'Premium Quality Delicious', subtitle: 'Idli & Sambar', category: 'IDLI_SAMBAR_DIET', discount: '', imgUrl: '/products/idli_sambar_dietFoodHeroBanner.png', align: 'left' },
+  { id: '167', foodId: 'poha_upma', title: 'Premium Quality Delicious', subtitle: 'Poha & Upma', category: 'POHA_UPMA_DIET', discount: '', imgUrl: '/products/poha_upma_dietFoodHeroBanner.png', align: 'left' },
 ];
 
 export const HealthyDietHeroBannerLeftContent: BannerItemContent[] = [
