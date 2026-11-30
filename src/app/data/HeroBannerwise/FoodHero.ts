@@ -455,6 +455,9 @@ export const FoodDietHeroBannerLeftContent: BannerItemContent[] = [
   { id: '165', foodId: 'soya_chaap', title: 'Premium Quality Delicious', subtitle: 'Soya Chaap', category: 'SOYA_CHAAP_DIET', discount: '', imgUrl: '/products/soya_chaap_dietFoodHeroBanner.png', align: 'left' },
   { id: '166', foodId: 'idli_sambar', title: 'Premium Quality Delicious', subtitle: 'Idli & Sambar', category: 'IDLI_SAMBAR_DIET', discount: '', imgUrl: '/products/idli_sambar_dietFoodHeroBanner.png', align: 'left' },
   { id: '167', foodId: 'poha_upma', title: 'Premium Quality Delicious', subtitle: 'Poha & Upma', category: 'POHA_UPMA_DIET', discount: '', imgUrl: '/products/poha_upma_dietFoodHeroBanner.png', align: 'left' },
+  { id: '168', foodId: 'moong_dal_chilla', title: 'Premium Quality Delicious', subtitle: 'Moong Dal Chilla', category: 'MOONG_DAL_CHILLA_DIET', discount: '', imgUrl: '/products/moong_dal_chilla_dietFoodHeroBanner.png', align: 'left' },
+  { id: '169', foodId: 'ragi_dosa', title: 'Premium Quality Delicious', subtitle: 'Ragi Dosa', category: 'RAGI_DOSA_DIET', discount: '', imgUrl: '/products/ragi_dosa_dietFoodHeroBanner.png', align: 'left' },
+  { id: '170', foodId: 'multigrain_thali', title: 'Premium Quality Delicious', subtitle: 'Multigrain Thali', category: 'MULTIGRAIN_THALI_DIET', discount: '', imgUrl: '/products/multigrain_thali_dietFoodHeroBanner.png', align: 'left' },
 ];
 
 export const HealthyDietHeroBannerLeftContent: BannerItemContent[] = [
