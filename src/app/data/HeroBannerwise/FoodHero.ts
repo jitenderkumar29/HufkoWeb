@@ -458,6 +458,9 @@ export const FoodDietHeroBannerLeftContent: BannerItemContent[] = [
   { id: '168', foodId: 'moong_dal_chilla', title: 'Premium Quality Delicious', subtitle: 'Moong Dal Chilla', category: 'MOONG_DAL_CHILLA_DIET', discount: '', imgUrl: '/products/moong_dal_chilla_dietFoodHeroBanner.png', align: 'left' },
   { id: '169', foodId: 'ragi_dosa', title: 'Premium Quality Delicious', subtitle: 'Ragi Dosa', category: 'RAGI_DOSA_DIET', discount: '', imgUrl: '/products/ragi_dosa_dietFoodHeroBanner.png', align: 'left' },
   { id: '170', foodId: 'multigrain_thali', title: 'Premium Quality Delicious', subtitle: 'Multigrain Thali', category: 'MULTIGRAIN_THALI_DIET', discount: '', imgUrl: '/products/multigrain_thali_dietFoodHeroBanner.png', align: 'left' },
+  { id: '171', foodId: 'burrito_bowl', title: 'Premium Quality Delicious', subtitle: 'Burrito Bowl', category: 'BURRITO_BOWL_DIET', discount: '', imgUrl: '/products/burrito_bowl_dietFoodHeroBanner.png', align: 'left' },
+  { id: '172', foodId: 'sugar_free_ice_cream', title: 'Premium Quality Delicious', subtitle: 'Sugar-Free Ice Cream', category: 'SUGAR_FREE_ICE_CREAM_DIET', discount: '', imgUrl: '/products/sugar_free_ice_cream_dietFoodHeroBanner.png', align: 'left' },
+  { id: '173', foodId: 'keto_meals', title: 'Premium Quality Delicious', subtitle: 'Keto Meals', category: 'KETO_MEALS_DIET', discount: '', imgUrl: '/products/keto_meals_dietFoodHeroBanner.png', align: 'left' },
 ];
 
 export const HealthyDietHeroBannerLeftContent: BannerItemContent[] = [
