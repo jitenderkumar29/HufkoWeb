@@ -461,6 +461,8 @@ export const FoodDietHeroBannerLeftContent: BannerItemContent[] = [
   { id: '171', foodId: 'burrito_bowl', title: 'Premium Quality Delicious', subtitle: 'Burrito Bowl', category: 'BURRITO_BOWL_DIET', discount: '', imgUrl: '/products/burrito_bowl_dietFoodHeroBanner.png', align: 'left' },
   { id: '172', foodId: 'sugar_free_ice_cream', title: 'Premium Quality Delicious', subtitle: 'Sugar-Free Ice Cream', category: 'SUGAR_FREE_ICE_CREAM_DIET', discount: '', imgUrl: '/products/sugar_free_ice_cream_dietFoodHeroBanner.png', align: 'left' },
   { id: '173', foodId: 'keto_meals', title: 'Premium Quality Delicious', subtitle: 'Keto Meals', category: 'KETO_MEALS_DIET', discount: '', imgUrl: '/products/keto_meals_dietFoodHeroBanner.png', align: 'left' },
+  { id: '174', foodId: 'low_carb', title: 'Premium Quality Delicious', subtitle: 'Low Carb', category: 'LOW_CARB_DIET', discount: '', imgUrl: '/products/low_carb_dietFoodHeroBanner.png', align: 'left' },
+  { id: '175', foodId: 'high_fibre', title: 'Premium Quality Delicious', subtitle: 'High Fibre', category: 'HIGH_FIBRE_DIET', discount: '', imgUrl: '/products/high_fibre_dietFoodHeroBanner.png', align: 'left' },
 ];
 
 export const HealthyDietHeroBannerLeftContent: BannerItemContent[] = [
